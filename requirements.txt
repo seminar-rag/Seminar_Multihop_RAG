@@ -1,0 +1,22 @@
+# Core RAG dependencies
+langchain>=1.1.0
+langchain-community>=0.4.1
+langchain-ollama>=1.0.0
+langchain-google-genai>=3.2.0
+langchain-huggingface>=1.1.0
+
+# Vector store
+faiss-cpu>=1.13.0
+
+# PDF processing
+pypdf>=6.4.0
+
+# Local embeddings
+sentence-transformers>=5.1.2
+
+# Utilities
+python-dotenv>=1.2.0
+
+# Jupyter (for evaluation notebook)
+jupyter>=1.1.1
+ipykernel>=7.1.0
