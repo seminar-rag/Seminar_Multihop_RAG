@@ -52,7 +52,8 @@ Get a free Gemini API key at: <https://aistudio.google.com/apikey> (see details 
 
 ### 4. Build the Index
 
-Otherwise place your PDF papers in `data/raw/`. The folder is empty by default for copyright reasons.
+Place your PDF papers in `data/raw/`. The folder is empty by default for copyright reasons.
+If it doesn't exist yet, you have to create it and place your pdf files there.
 
 Then run:
 
