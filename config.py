@@ -6,6 +6,9 @@ All paths and model settings are centralized here.
 import os
 from pathlib import Path
 from dotenv import load_dotenv
+from langchain_google_genai import ChatGoogleGenerativeAI
+from langchain_ollama import ChatOllama
+
 
 # Load environment variables from .env file
 load_dotenv()
@@ -129,8 +132,6 @@ def get_llm():
         A LangChain chat model instance.
     """
     if LLM_PROVIDER == "gemini":
-        from langchain_google_genai import ChatGoogleGenerativeAI
-
         api_key = os.getenv("GOOGLE_API_KEY")
         if not api_key:
             raise ValueError(
@@ -146,8 +147,6 @@ def get_llm():
         )
 
     elif LLM_PROVIDER == "ollama":
-        from langchain_ollama import ChatOllama
-
         return ChatOllama(
             model=OLLAMA_MODEL,
             base_url=OLLAMA_BASE_URL,

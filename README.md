@@ -14,7 +14,7 @@ For other languaes (e.g., German), you have to change out the embedding model fo
 ### 1. Prerequisites
 
 - Python 3.10+
-- [Ollama](https://ollama.ai/) installed (for free local LLM) or [Gemini API key](https://aistudio.google.com/apikey) (1M Tokens free per day)
+- [Ollama](https://ollama.ai/) installed (for free local LLM) or [Gemini API key](https://aistudio.google.com/apikey) (for cloud LLM)
 
 ### 2. Installation
 
@@ -27,7 +27,7 @@ source RAG_Prototype/bin/activate  # Linux/Mac
 # Install dependencies
 pip install -r requirements.txt
 
-# Pull the LLM model (if using Ollama)
+# (if using Ollama) Pull the LLM model
 ollama pull mistral:7b-instruct
 ```
 
@@ -48,11 +48,9 @@ LLM_PROVIDER=gemini
 GOOGLE_API_KEY=your_api_key_here
 ```
 
-Get a free Gemini API key at: <https://aistudio.google.com/apikey> (1M Tokens per day)
+Get a free Gemini API key at: <https://aistudio.google.com/apikey> (see details for free tier limits).
 
 ### 4. Build the Index
-
-!If you want ask the same questions that are asked in the evaluation, you can **skip** this step and just use the generated faiss index in `index/faiss_index/` in the repo!
 
 Otherwise place your PDF papers in `data/raw/`. The folder is empty by default for copyright reasons.
 

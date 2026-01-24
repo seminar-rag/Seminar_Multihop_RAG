@@ -96,7 +96,8 @@ SUBQUESTION: <follow-up question or NO_SUBQUESTION>
 """)
 
 
-RERANK_PROMPT = PromptTemplate.from_template("""You are a research assistant selecting the most relevant passages to answer a question.
+RERANK_PROMPT = PromptTemplate.from_template("""
+You are a research assistant selecting the most relevant passages to answer a question.
 
 QUESTION: {question}
 

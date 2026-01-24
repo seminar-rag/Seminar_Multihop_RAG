@@ -45,3 +45,4 @@ Thumbs.db
 
 # PDF files (copyrighted)
 data/raw/*.pdf
+index/faiss_index/
